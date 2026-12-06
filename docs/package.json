@@ -19,12 +19,12 @@
     "@excalidraw/utils": "0.1.5",
     "esbuild": "0.28.2",
     "linkinator": "8.1.0",
-    "puppeteer-core": "25.18.1",
+    "puppeteer-core": "25.19.0",
     "vitepress": "1.6.4"
   },
   "overrides": {
     "vite": "^6.4.3",
     "glob": "^14.0.6",
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.10"
   }
 }
